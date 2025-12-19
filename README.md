@@ -123,14 +123,10 @@ Kannur University (2021 – 2024)
 ---
 
 ## 📊 GitHub Stats
+[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=adithdotv&theme=dark&background=000000)](https://git.io/streak-stats)
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=soorajdotk&show_icons=true&theme=dark" />
-</p>
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=soorajdotk&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
 
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=soorajdotk&theme=dark" />
-</p>
 
 ---
 
